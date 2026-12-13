@@ -1,0 +1,6 @@
+https://github.com/myanb7001-dot/zzu-p2-q04-apparatus-technical-route
+
+赛题：实验装置与技术路线图
+Challenge ID：challenge-9034312d
+
+本仓库即该 Skill 的根目录，公开可访问，无需登录。
